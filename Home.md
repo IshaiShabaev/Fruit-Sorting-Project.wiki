@@ -20,6 +20,10 @@ This project replaces an old computer (DOC) with a Raspberry Pi (Python) that op
 
 [Touchscreen](https://www.amazon.com/gp/product/B07L6WT77H/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1)
 
+[ Push Button Switch ](https://www.amazon.com/gp/product/B08P4HKCVX/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)
+
+[Dupont Wire](https://www.amazon.com/gp/product/B07GD1TH2K/ref=ppx_yo_dt_b_asin_title_o05_s01?ie=UTF8&psc=1)
+
 ### Datasheets
 
 [Datasheet_BES008M_127015_en.pdf](https://github.com/IshaiShabaev/Fruit-Sorting-Project/files/9150891/Datasheet_BES008M_127015_en.pdf)

@@ -1,3 +1,5 @@
 Welcome to the Fruit-Sorting-Project wiki!
 
 This project replaces an old computer (DOC) with a Raspberry Pi (Python) that operates a fruit sorting machine.
+
+![ASSY](https://i.postimg.cc/grFc2WMy/IMG-1712.jpg)

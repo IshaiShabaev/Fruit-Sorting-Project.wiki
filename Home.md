@@ -8,6 +8,10 @@ Pinout:
 
 Hardware:
 
+raspberry pi 4 
+
+Touchscreen 
+
 [Datasheet_BES008M_127015_en.pdf](https://github.com/IshaiShabaev/Fruit-Sorting-Project/files/9150891/Datasheet_BES008M_127015_en.pdf)
 
 [Inductives Catalogue.pdf](https://github.com/IshaiShabaev/Fruit-Sorting-Project/files/9150896/Inductives.Catalogue.pdf)

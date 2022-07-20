@@ -8,9 +8,13 @@ This project replaces an old computer (DOC) with a Raspberry Pi (Python) that op
 
 ### Hardware:
 
-raspberry pi 4 
+raspberry pi 4
 
-Touchscreen 
+[Relay Module](https://www.amazon.com/gp/product/B00KTELP3I/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1) 
+
+[Power Supply](https://www.amazon.com/gp/product/B07RT54H9V/ref=ppx_yo_dt_b_asin_title_o06_s01?ie=UTF8&psc=1)
+
+[Touchscreen](https://www.amazon.com/gp/product/B07L6WT77H/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1)
 
 [Datasheet_BES008M_127015_en.pdf](https://github.com/IshaiShabaev/Fruit-Sorting-Project/files/9150891/Datasheet_BES008M_127015_en.pdf)
 

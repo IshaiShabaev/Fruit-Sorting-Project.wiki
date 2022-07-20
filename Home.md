@@ -8,7 +8,11 @@ This project replaces an old computer (DOC) with a Raspberry Pi (Python) that op
 
 ### Hardware:
 
-raspberry pi 4
+[raspberry pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)
+
+[Load Cell Weight Sensor HX711](https://www.amazon.com/gp/product/B07GQPV6C4/ref=ppx_yo_dt_b_asin_title_o06_s01?ie=UTF8&psc=1)
+
+[Detecting Distance Sensor ](https://www.amazon.com/gp/product/B07P3LG7NP/ref=ppx_yo_dt_b_asin_title_o06_s01?ie=UTF8&psc=1)
 
 [Relay Module](https://www.amazon.com/gp/product/B00KTELP3I/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1) 
 

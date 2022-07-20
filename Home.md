@@ -1,12 +1,12 @@
-Welcome to the Fruit-Sorting-Project wiki!
+## Welcome to the Fruit-Sorting-Project wiki!
 
 This project replaces an old computer (DOC) with a Raspberry Pi (Python) that operates a fruit sorting machine.
 
-Pinout:
+### Pinout:
 
 [PinOut.pptx](https://github.com/IshaiShabaev/Fruit-Sorting-Project/files/9150887/PinOut.pptx)
 
-Hardware:
+### Hardware:
 
 raspberry pi 4 
 

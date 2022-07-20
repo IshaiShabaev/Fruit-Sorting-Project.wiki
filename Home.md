@@ -2,7 +2,7 @@
 
 This project replaces an old computer (DOC) with a Raspberry Pi (Python) that operates a fruit sorting machine.
 
-### Pinout:
+### Pinout Diagram:
 
 [PinOut.pptx](https://github.com/IshaiShabaev/Fruit-Sorting-Project/files/9150887/PinOut.pptx)
 
@@ -16,11 +16,15 @@ raspberry pi 4
 
 [Touchscreen](https://www.amazon.com/gp/product/B07L6WT77H/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1)
 
+### Datasheets
+
 [Datasheet_BES008M_127015_en.pdf](https://github.com/IshaiShabaev/Fruit-Sorting-Project/files/9150891/Datasheet_BES008M_127015_en.pdf)
 
 [Inductives Catalogue.pdf](https://github.com/IshaiShabaev/Fruit-Sorting-Project/files/9150896/Inductives.Catalogue.pdf)
 
 [1030.pdf](https://github.com/IshaiShabaev/Fruit-Sorting-Project/files/9150894/1030.pdf)
+
+### Pictures
 
 ![ASSY](https://i.postimg.cc/grFc2WMy/IMG-1712.jpg)
 
